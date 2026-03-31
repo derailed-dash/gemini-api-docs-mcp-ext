@@ -1,0 +1,13 @@
+{
+  "name": "gemini-api-docs-mcp-ext",
+  "version": "1.0.0",
+  "mcpServers": {
+    "gemini-api-docs-mcp.dev": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "gemini-api-docs-mcp.dev"
+      ]
+    }
+  }
+}

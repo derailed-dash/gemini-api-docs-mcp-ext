@@ -1,0 +1,16 @@
+{
+  "name": "gemini-api-docs-mcp-ext",
+  "version": "1.0.0",
+  "description": "A Gemini CLI extension to provide context from the official Gemini API documentation using MCP.",
+  "keywords": [
+    "geminicli",
+    "extension",
+    "gemini-api",
+    "docs",
+    "mcp",
+    "gemini-api-docs",
+    "gemini-api-docs-mcp"
+  ],
+  "author": "Darren (Dazbo) Lester",
+  "license": "MIT"
+}
