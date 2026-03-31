@@ -4,6 +4,16 @@ This is a Gemini CLI extension that integrates the [Gemini API Documentation MCP
 
 The purpose of this extension is to facilitate installation of the Gemini API Documentation MCP server into Gemini CLI using the standard extension installation mechanism.
 
+## One-Line Installation
+
+To install this extension into your Gemini CLI, run:
+
+```bash
+gemini extensions install https://github.com/derailed-dash/gemini-api-docs-mcp-ext
+```
+
+Once installed, simply start the Gemini CLI and run `/mcp` to verify the `gemini-api-docs-mcp.dev` tools are loaded. 
+
 ## What This Extension Does
 
 By providing the agent with a direct line to the official documentation, this extension enables the Gemini CLI to:
@@ -18,16 +28,6 @@ This makes the extension incredibly useful for developers building applications 
 ## How It Works
 
 This extension is a lightweight wrapper that configures the Gemini CLI to use the `gemini-api-docs-mcp.dev` server. It uses the Model Context Protocol (MCP) to allow Gemini to "search" and "read" official documentation as needed.
-
-## Installation
-
-To install this extension into your Gemini CLI, run:
-
-```bash
-gemini extensions install https://github.com/derailed-dash/gemini-docs-mcp-ext
-```
-
-Once installed, simply start the Gemini CLI and run `/mcp` to verify the `gemini-api-docs-mcp.dev` tools are loaded. 
 
 ## Documentation Reference
 
