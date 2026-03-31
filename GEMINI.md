@@ -1,6 +1,6 @@
 # Gemini API Documentation Agent Instructions
 
-This extension provides tools to access official Google Gemini API documentation using the `gemini-api-docs-mcp.dev` server.
+This extension provides tools to access official Google Gemini API documentation using the `gemini-api-docs-mcp` server.
 
 ## Capabilities
 
